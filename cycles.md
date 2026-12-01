@@ -21,4 +21,4 @@ Result (Task 1, normalised avg of R@2/5/10/B-pref, mean±SD over 3 seeds; groupe
 - Task 2 floor (every pair NEI, formula unverified): macro-F1 0.186.
 Why: pool numbers are optimistic (about 20.5k candidates instead of 394k, and every gold of the fold is in the pool), so the full-corpus dense number will be lower. German is far easier than Levantine Arabic for a small multilingual model. Seeds only change folds and the pool sample, since nothing is trained.
 Decision: continue -> next H: full-corpus bge-m3 dense (stages index + baseline on Kaggle) gives the first honest number; fine-tune only if it is not trivially strong.
-Needs user: approval to launch the Kaggle \`index\` stage (a release/pre-release); organizer answer on translate-test; registration.
+Needs user: approval to launch the Kaggle `index` stage (a release/pre-release); organizer answer on translate-test; registration.
