@@ -1,1 +1,93 @@
 run_id,date,commit,cycle,variant,seed,split,fold,metric,value,gpu_hours,notes,data_hash
+C0-bm25-full-ar-s42,2026-12-02,14b44f3,C0,bm25-full-ar,42,grouped5cv-train,mean5,recall@2,0.0013,0,"full corpus 394269 docs, claim as-is, no translation",9034b8bcb1
+C0-bm25-full-ar-s42,2026-12-02,14b44f3,C0,bm25-full-ar,42,grouped5cv-train,mean5,recall@5,0.0024,0,"full corpus 394269 docs, claim as-is, no translation",9034b8bcb1
+C0-bm25-full-ar-s42,2026-12-02,14b44f3,C0,bm25-full-ar,42,grouped5cv-train,mean5,recall@10,0.0028,0,"full corpus 394269 docs, claim as-is, no translation",9034b8bcb1
+C0-bm25-full-ar-s42,2026-12-02,14b44f3,C0,bm25-full-ar,42,grouped5cv-train,mean5,bpref,0.0009,0,"full corpus 394269 docs, claim as-is, no translation",9034b8bcb1
+C0-bm25-full-ar-s42,2026-12-02,14b44f3,C0,bm25-full-ar,42,grouped5cv-train,mean5,avg,0.0018,0,"full corpus 394269 docs, claim as-is, no translation",9034b8bcb1
+C0-bm25-full-ar-s123,2026-12-02,14b44f3,C0,bm25-full-ar,123,grouped5cv-train,mean5,recall@2,0.0013,0,"full corpus 394269 docs, claim as-is, no translation",9034b8bcb1
+C0-bm25-full-ar-s123,2026-12-02,14b44f3,C0,bm25-full-ar,123,grouped5cv-train,mean5,recall@5,0.0024,0,"full corpus 394269 docs, claim as-is, no translation",9034b8bcb1
+C0-bm25-full-ar-s123,2026-12-02,14b44f3,C0,bm25-full-ar,123,grouped5cv-train,mean5,recall@10,0.0028,0,"full corpus 394269 docs, claim as-is, no translation",9034b8bcb1
+C0-bm25-full-ar-s123,2026-12-02,14b44f3,C0,bm25-full-ar,123,grouped5cv-train,mean5,bpref,0.0009,0,"full corpus 394269 docs, claim as-is, no translation",9034b8bcb1
+C0-bm25-full-ar-s123,2026-12-02,14b44f3,C0,bm25-full-ar,123,grouped5cv-train,mean5,avg,0.0018,0,"full corpus 394269 docs, claim as-is, no translation",9034b8bcb1
+C0-bm25-full-ar-s2024,2026-12-02,14b44f3,C0,bm25-full-ar,2024,grouped5cv-train,mean5,recall@2,0.0013,0,"full corpus 394269 docs, claim as-is, no translation",9034b8bcb1
+C0-bm25-full-ar-s2024,2026-12-02,14b44f3,C0,bm25-full-ar,2024,grouped5cv-train,mean5,recall@5,0.0024,0,"full corpus 394269 docs, claim as-is, no translation",9034b8bcb1
+C0-bm25-full-ar-s2024,2026-12-02,14b44f3,C0,bm25-full-ar,2024,grouped5cv-train,mean5,recall@10,0.0028,0,"full corpus 394269 docs, claim as-is, no translation",9034b8bcb1
+C0-bm25-full-ar-s2024,2026-12-02,14b44f3,C0,bm25-full-ar,2024,grouped5cv-train,mean5,bpref,0.0009,0,"full corpus 394269 docs, claim as-is, no translation",9034b8bcb1
+C0-bm25-full-ar-s2024,2026-12-02,14b44f3,C0,bm25-full-ar,2024,grouped5cv-train,mean5,avg,0.0018,0,"full corpus 394269 docs, claim as-is, no translation",9034b8bcb1
+C0-bm25-pool-ar-s42,2026-12-02,14b44f3,C0,bm25-pool-ar,42,grouped5cv-train,mean5,recall@2,0.0103,0,BM25 restricted to dense pool; OPTIMISTIC; pool sizes 20508-20553,9034b8bcb1
+C0-bm25-pool-ar-s42,2026-12-02,14b44f3,C0,bm25-pool-ar,42,grouped5cv-train,mean5,recall@5,0.0132,0,BM25 restricted to dense pool; OPTIMISTIC; pool sizes 20508-20553,9034b8bcb1
+C0-bm25-pool-ar-s42,2026-12-02,14b44f3,C0,bm25-pool-ar,42,grouped5cv-train,mean5,recall@10,0.0199,0,BM25 restricted to dense pool; OPTIMISTIC; pool sizes 20508-20553,9034b8bcb1
+C0-bm25-pool-ar-s42,2026-12-02,14b44f3,C0,bm25-pool-ar,42,grouped5cv-train,mean5,bpref,0.0079,0,BM25 restricted to dense pool; OPTIMISTIC; pool sizes 20508-20553,9034b8bcb1
+C0-bm25-pool-ar-s42,2026-12-02,14b44f3,C0,bm25-pool-ar,42,grouped5cv-train,mean5,avg,0.0128,0,BM25 restricted to dense pool; OPTIMISTIC; pool sizes 20508-20553,9034b8bcb1
+C0-bm25-pool-ar-s123,2026-12-02,14b44f3,C0,bm25-pool-ar,123,grouped5cv-train,mean5,recall@2,0.0083,0,BM25 restricted to dense pool; OPTIMISTIC; pool sizes 20508-20553,9034b8bcb1
+C0-bm25-pool-ar-s123,2026-12-02,14b44f3,C0,bm25-pool-ar,123,grouped5cv-train,mean5,recall@5,0.0137,0,BM25 restricted to dense pool; OPTIMISTIC; pool sizes 20508-20553,9034b8bcb1
+C0-bm25-pool-ar-s123,2026-12-02,14b44f3,C0,bm25-pool-ar,123,grouped5cv-train,mean5,recall@10,0.0179,0,BM25 restricted to dense pool; OPTIMISTIC; pool sizes 20508-20553,9034b8bcb1
+C0-bm25-pool-ar-s123,2026-12-02,14b44f3,C0,bm25-pool-ar,123,grouped5cv-train,mean5,bpref,0.0069,0,BM25 restricted to dense pool; OPTIMISTIC; pool sizes 20508-20553,9034b8bcb1
+C0-bm25-pool-ar-s123,2026-12-02,14b44f3,C0,bm25-pool-ar,123,grouped5cv-train,mean5,avg,0.0117,0,BM25 restricted to dense pool; OPTIMISTIC; pool sizes 20508-20553,9034b8bcb1
+C0-bm25-pool-ar-s2024,2026-12-02,14b44f3,C0,bm25-pool-ar,2024,grouped5cv-train,mean5,recall@2,0.0103,0,BM25 restricted to dense pool; OPTIMISTIC; pool sizes 20508-20553,9034b8bcb1
+C0-bm25-pool-ar-s2024,2026-12-02,14b44f3,C0,bm25-pool-ar,2024,grouped5cv-train,mean5,recall@5,0.0138,0,BM25 restricted to dense pool; OPTIMISTIC; pool sizes 20508-20553,9034b8bcb1
+C0-bm25-pool-ar-s2024,2026-12-02,14b44f3,C0,bm25-pool-ar,2024,grouped5cv-train,mean5,recall@10,0.0183,0,BM25 restricted to dense pool; OPTIMISTIC; pool sizes 20508-20553,9034b8bcb1
+C0-bm25-pool-ar-s2024,2026-12-02,14b44f3,C0,bm25-pool-ar,2024,grouped5cv-train,mean5,bpref,0.0069,0,BM25 restricted to dense pool; OPTIMISTIC; pool sizes 20508-20553,9034b8bcb1
+C0-bm25-pool-ar-s2024,2026-12-02,14b44f3,C0,bm25-pool-ar,2024,grouped5cv-train,mean5,avg,0.0123,0,BM25 restricted to dense pool; OPTIMISTIC; pool sizes 20508-20553,9034b8bcb1
+C0-bm25-full-de-s42,2026-12-02,14b44f3,C0,bm25-full-de,42,grouped5cv-train,mean5,recall@2,0.0006,0,"full corpus 394269 docs, claim as-is, no translation",9034b8bcb1
+C0-bm25-full-de-s42,2026-12-02,14b44f3,C0,bm25-full-de,42,grouped5cv-train,mean5,recall@5,0.0004,0,"full corpus 394269 docs, claim as-is, no translation",9034b8bcb1
+C0-bm25-full-de-s42,2026-12-02,14b44f3,C0,bm25-full-de,42,grouped5cv-train,mean5,recall@10,0.0011,0,"full corpus 394269 docs, claim as-is, no translation",9034b8bcb1
+C0-bm25-full-de-s42,2026-12-02,14b44f3,C0,bm25-full-de,42,grouped5cv-train,mean5,bpref,0.0003,0,"full corpus 394269 docs, claim as-is, no translation",9034b8bcb1
+C0-bm25-full-de-s42,2026-12-02,14b44f3,C0,bm25-full-de,42,grouped5cv-train,mean5,avg,0.0006,0,"full corpus 394269 docs, claim as-is, no translation",9034b8bcb1
+C0-bm25-full-de-s123,2026-12-02,14b44f3,C0,bm25-full-de,123,grouped5cv-train,mean5,recall@2,0.0006,0,"full corpus 394269 docs, claim as-is, no translation",9034b8bcb1
+C0-bm25-full-de-s123,2026-12-02,14b44f3,C0,bm25-full-de,123,grouped5cv-train,mean5,recall@5,0.0004,0,"full corpus 394269 docs, claim as-is, no translation",9034b8bcb1
+C0-bm25-full-de-s123,2026-12-02,14b44f3,C0,bm25-full-de,123,grouped5cv-train,mean5,recall@10,0.0011,0,"full corpus 394269 docs, claim as-is, no translation",9034b8bcb1
+C0-bm25-full-de-s123,2026-12-02,14b44f3,C0,bm25-full-de,123,grouped5cv-train,mean5,bpref,0.0003,0,"full corpus 394269 docs, claim as-is, no translation",9034b8bcb1
+C0-bm25-full-de-s123,2026-12-02,14b44f3,C0,bm25-full-de,123,grouped5cv-train,mean5,avg,0.0006,0,"full corpus 394269 docs, claim as-is, no translation",9034b8bcb1
+C0-bm25-full-de-s2024,2026-12-02,14b44f3,C0,bm25-full-de,2024,grouped5cv-train,mean5,recall@2,0.0006,0,"full corpus 394269 docs, claim as-is, no translation",9034b8bcb1
+C0-bm25-full-de-s2024,2026-12-02,14b44f3,C0,bm25-full-de,2024,grouped5cv-train,mean5,recall@5,0.0004,0,"full corpus 394269 docs, claim as-is, no translation",9034b8bcb1
+C0-bm25-full-de-s2024,2026-12-02,14b44f3,C0,bm25-full-de,2024,grouped5cv-train,mean5,recall@10,0.0011,0,"full corpus 394269 docs, claim as-is, no translation",9034b8bcb1
+C0-bm25-full-de-s2024,2026-12-02,14b44f3,C0,bm25-full-de,2024,grouped5cv-train,mean5,bpref,0.0003,0,"full corpus 394269 docs, claim as-is, no translation",9034b8bcb1
+C0-bm25-full-de-s2024,2026-12-02,14b44f3,C0,bm25-full-de,2024,grouped5cv-train,mean5,avg,0.0006,0,"full corpus 394269 docs, claim as-is, no translation",9034b8bcb1
+C0-bm25-pool-de-s42,2026-12-02,14b44f3,C0,bm25-pool-de,42,grouped5cv-train,mean5,recall@2,0.0071,0,BM25 restricted to dense pool; OPTIMISTIC; pool sizes 20508-20553,9034b8bcb1
+C0-bm25-pool-de-s42,2026-12-02,14b44f3,C0,bm25-pool-de,42,grouped5cv-train,mean5,recall@5,0.0263,0,BM25 restricted to dense pool; OPTIMISTIC; pool sizes 20508-20553,9034b8bcb1
+C0-bm25-pool-de-s42,2026-12-02,14b44f3,C0,bm25-pool-de,42,grouped5cv-train,mean5,recall@10,0.0402,0,BM25 restricted to dense pool; OPTIMISTIC; pool sizes 20508-20553,9034b8bcb1
+C0-bm25-pool-de-s42,2026-12-02,14b44f3,C0,bm25-pool-de,42,grouped5cv-train,mean5,bpref,0.0074,0,BM25 restricted to dense pool; OPTIMISTIC; pool sizes 20508-20553,9034b8bcb1
+C0-bm25-pool-de-s42,2026-12-02,14b44f3,C0,bm25-pool-de,42,grouped5cv-train,mean5,avg,0.0202,0,BM25 restricted to dense pool; OPTIMISTIC; pool sizes 20508-20553,9034b8bcb1
+C0-bm25-pool-de-s123,2026-12-02,14b44f3,C0,bm25-pool-de,123,grouped5cv-train,mean5,recall@2,0.0058,0,BM25 restricted to dense pool; OPTIMISTIC; pool sizes 20508-20553,9034b8bcb1
+C0-bm25-pool-de-s123,2026-12-02,14b44f3,C0,bm25-pool-de,123,grouped5cv-train,mean5,recall@5,0.0207,0,BM25 restricted to dense pool; OPTIMISTIC; pool sizes 20508-20553,9034b8bcb1
+C0-bm25-pool-de-s123,2026-12-02,14b44f3,C0,bm25-pool-de,123,grouped5cv-train,mean5,recall@10,0.0388,0,BM25 restricted to dense pool; OPTIMISTIC; pool sizes 20508-20553,9034b8bcb1
+C0-bm25-pool-de-s123,2026-12-02,14b44f3,C0,bm25-pool-de,123,grouped5cv-train,mean5,bpref,0.0056,0,BM25 restricted to dense pool; OPTIMISTIC; pool sizes 20508-20553,9034b8bcb1
+C0-bm25-pool-de-s123,2026-12-02,14b44f3,C0,bm25-pool-de,123,grouped5cv-train,mean5,avg,0.0177,0,BM25 restricted to dense pool; OPTIMISTIC; pool sizes 20508-20553,9034b8bcb1
+C0-bm25-pool-de-s2024,2026-12-02,14b44f3,C0,bm25-pool-de,2024,grouped5cv-train,mean5,recall@2,0.0167,0,BM25 restricted to dense pool; OPTIMISTIC; pool sizes 20508-20553,9034b8bcb1
+C0-bm25-pool-de-s2024,2026-12-02,14b44f3,C0,bm25-pool-de,2024,grouped5cv-train,mean5,recall@5,0.0288,0,BM25 restricted to dense pool; OPTIMISTIC; pool sizes 20508-20553,9034b8bcb1
+C0-bm25-pool-de-s2024,2026-12-02,14b44f3,C0,bm25-pool-de,2024,grouped5cv-train,mean5,recall@10,0.044,0,BM25 restricted to dense pool; OPTIMISTIC; pool sizes 20508-20553,9034b8bcb1
+C0-bm25-pool-de-s2024,2026-12-02,14b44f3,C0,bm25-pool-de,2024,grouped5cv-train,mean5,bpref,0.0157,0,BM25 restricted to dense pool; OPTIMISTIC; pool sizes 20508-20553,9034b8bcb1
+C0-bm25-pool-de-s2024,2026-12-02,14b44f3,C0,bm25-pool-de,2024,grouped5cv-train,mean5,avg,0.0263,0,BM25 restricted to dense pool; OPTIMISTIC; pool sizes 20508-20553,9034b8bcb1
+C0-dense-pool-ar-s42,2026-12-02,14b44f3,C0,dense-pool-ar,42,grouped5cv-train,mean5,recall@2,0.0468,0,intfloat/multilingual-e5-small max_len 256; OPTIMISTIC pool 20508-20553 (= fold gold + 20000 random),9034b8bcb1
+C0-dense-pool-ar-s42,2026-12-02,14b44f3,C0,dense-pool-ar,42,grouped5cv-train,mean5,recall@5,0.0454,0,intfloat/multilingual-e5-small max_len 256; OPTIMISTIC pool 20508-20553 (= fold gold + 20000 random),9034b8bcb1
+C0-dense-pool-ar-s42,2026-12-02,14b44f3,C0,dense-pool-ar,42,grouped5cv-train,mean5,recall@10,0.079,0,intfloat/multilingual-e5-small max_len 256; OPTIMISTIC pool 20508-20553 (= fold gold + 20000 random),9034b8bcb1
+C0-dense-pool-ar-s42,2026-12-02,14b44f3,C0,dense-pool-ar,42,grouped5cv-train,mean5,bpref,0.0282,0,intfloat/multilingual-e5-small max_len 256; OPTIMISTIC pool 20508-20553 (= fold gold + 20000 random),9034b8bcb1
+C0-dense-pool-ar-s42,2026-12-02,14b44f3,C0,dense-pool-ar,42,grouped5cv-train,mean5,avg,0.0499,0,intfloat/multilingual-e5-small max_len 256; OPTIMISTIC pool 20508-20553 (= fold gold + 20000 random),9034b8bcb1
+C0-dense-pool-ar-s123,2026-12-02,14b44f3,C0,dense-pool-ar,123,grouped5cv-train,mean5,recall@2,0.0378,0,intfloat/multilingual-e5-small max_len 256; OPTIMISTIC pool 20508-20553 (= fold gold + 20000 random),9034b8bcb1
+C0-dense-pool-ar-s123,2026-12-02,14b44f3,C0,dense-pool-ar,123,grouped5cv-train,mean5,recall@5,0.0415,0,intfloat/multilingual-e5-small max_len 256; OPTIMISTIC pool 20508-20553 (= fold gold + 20000 random),9034b8bcb1
+C0-dense-pool-ar-s123,2026-12-02,14b44f3,C0,dense-pool-ar,123,grouped5cv-train,mean5,recall@10,0.0739,0,intfloat/multilingual-e5-small max_len 256; OPTIMISTIC pool 20508-20553 (= fold gold + 20000 random),9034b8bcb1
+C0-dense-pool-ar-s123,2026-12-02,14b44f3,C0,dense-pool-ar,123,grouped5cv-train,mean5,bpref,0.0235,0,intfloat/multilingual-e5-small max_len 256; OPTIMISTIC pool 20508-20553 (= fold gold + 20000 random),9034b8bcb1
+C0-dense-pool-ar-s123,2026-12-02,14b44f3,C0,dense-pool-ar,123,grouped5cv-train,mean5,avg,0.0442,0,intfloat/multilingual-e5-small max_len 256; OPTIMISTIC pool 20508-20553 (= fold gold + 20000 random),9034b8bcb1
+C0-dense-pool-ar-s2024,2026-12-02,14b44f3,C0,dense-pool-ar,2024,grouped5cv-train,mean5,recall@2,0.0391,0,intfloat/multilingual-e5-small max_len 256; OPTIMISTIC pool 20508-20553 (= fold gold + 20000 random),9034b8bcb1
+C0-dense-pool-ar-s2024,2026-12-02,14b44f3,C0,dense-pool-ar,2024,grouped5cv-train,mean5,recall@5,0.0447,0,intfloat/multilingual-e5-small max_len 256; OPTIMISTIC pool 20508-20553 (= fold gold + 20000 random),9034b8bcb1
+C0-dense-pool-ar-s2024,2026-12-02,14b44f3,C0,dense-pool-ar,2024,grouped5cv-train,mean5,recall@10,0.076,0,intfloat/multilingual-e5-small max_len 256; OPTIMISTIC pool 20508-20553 (= fold gold + 20000 random),9034b8bcb1
+C0-dense-pool-ar-s2024,2026-12-02,14b44f3,C0,dense-pool-ar,2024,grouped5cv-train,mean5,bpref,0.025,0,intfloat/multilingual-e5-small max_len 256; OPTIMISTIC pool 20508-20553 (= fold gold + 20000 random),9034b8bcb1
+C0-dense-pool-ar-s2024,2026-12-02,14b44f3,C0,dense-pool-ar,2024,grouped5cv-train,mean5,avg,0.0462,0,intfloat/multilingual-e5-small max_len 256; OPTIMISTIC pool 20508-20553 (= fold gold + 20000 random),9034b8bcb1
+C0-task2-all-NEI-floor-ar,2026-12-02,14b44f3,C0,task2-all-NEI-floor-ar,-,grouped5cv-train,all,e2e_macro_f1,0.1864,0,trivial floor: every retrieved pair labelled NEI; formula UNVERIFIED,9034b8bcb1
+C0-dense-pool-de-s42,2026-12-02,14b44f3,C0,dense-pool-de,42,grouped5cv-train,mean5,recall@2,0.1519,0,intfloat/multilingual-e5-small max_len 256; OPTIMISTIC pool 20508-20553 (= fold gold + 20000 random),9034b8bcb1
+C0-dense-pool-de-s42,2026-12-02,14b44f3,C0,dense-pool-de,42,grouped5cv-train,mean5,recall@5,0.14,0,intfloat/multilingual-e5-small max_len 256; OPTIMISTIC pool 20508-20553 (= fold gold + 20000 random),9034b8bcb1
+C0-dense-pool-de-s42,2026-12-02,14b44f3,C0,dense-pool-de,42,grouped5cv-train,mean5,recall@10,0.1928,0,intfloat/multilingual-e5-small max_len 256; OPTIMISTIC pool 20508-20553 (= fold gold + 20000 random),9034b8bcb1
+C0-dense-pool-de-s42,2026-12-02,14b44f3,C0,dense-pool-de,42,grouped5cv-train,mean5,bpref,0.0943,0,intfloat/multilingual-e5-small max_len 256; OPTIMISTIC pool 20508-20553 (= fold gold + 20000 random),9034b8bcb1
+C0-dense-pool-de-s42,2026-12-02,14b44f3,C0,dense-pool-de,42,grouped5cv-train,mean5,avg,0.1448,0,intfloat/multilingual-e5-small max_len 256; OPTIMISTIC pool 20508-20553 (= fold gold + 20000 random),9034b8bcb1
+C0-dense-pool-de-s123,2026-12-02,14b44f3,C0,dense-pool-de,123,grouped5cv-train,mean5,recall@2,0.1436,0,intfloat/multilingual-e5-small max_len 256; OPTIMISTIC pool 20508-20553 (= fold gold + 20000 random),9034b8bcb1
+C0-dense-pool-de-s123,2026-12-02,14b44f3,C0,dense-pool-de,123,grouped5cv-train,mean5,recall@5,0.1397,0,intfloat/multilingual-e5-small max_len 256; OPTIMISTIC pool 20508-20553 (= fold gold + 20000 random),9034b8bcb1
+C0-dense-pool-de-s123,2026-12-02,14b44f3,C0,dense-pool-de,123,grouped5cv-train,mean5,recall@10,0.199,0,intfloat/multilingual-e5-small max_len 256; OPTIMISTIC pool 20508-20553 (= fold gold + 20000 random),9034b8bcb1
+C0-dense-pool-de-s123,2026-12-02,14b44f3,C0,dense-pool-de,123,grouped5cv-train,mean5,bpref,0.0972,0,intfloat/multilingual-e5-small max_len 256; OPTIMISTIC pool 20508-20553 (= fold gold + 20000 random),9034b8bcb1
+C0-dense-pool-de-s123,2026-12-02,14b44f3,C0,dense-pool-de,123,grouped5cv-train,mean5,avg,0.1449,0,intfloat/multilingual-e5-small max_len 256; OPTIMISTIC pool 20508-20553 (= fold gold + 20000 random),9034b8bcb1
+C0-dense-pool-de-s2024,2026-12-02,14b44f3,C0,dense-pool-de,2024,grouped5cv-train,mean5,recall@2,0.1481,0,intfloat/multilingual-e5-small max_len 256; OPTIMISTIC pool 20508-20553 (= fold gold + 20000 random),9034b8bcb1
+C0-dense-pool-de-s2024,2026-12-02,14b44f3,C0,dense-pool-de,2024,grouped5cv-train,mean5,recall@5,0.1415,0,intfloat/multilingual-e5-small max_len 256; OPTIMISTIC pool 20508-20553 (= fold gold + 20000 random),9034b8bcb1
+C0-dense-pool-de-s2024,2026-12-02,14b44f3,C0,dense-pool-de,2024,grouped5cv-train,mean5,recall@10,0.1981,0,intfloat/multilingual-e5-small max_len 256; OPTIMISTIC pool 20508-20553 (= fold gold + 20000 random),9034b8bcb1
+C0-dense-pool-de-s2024,2026-12-02,14b44f3,C0,dense-pool-de,2024,grouped5cv-train,mean5,bpref,0.1046,0,intfloat/multilingual-e5-small max_len 256; OPTIMISTIC pool 20508-20553 (= fold gold + 20000 random),9034b8bcb1
+C0-dense-pool-de-s2024,2026-12-02,14b44f3,C0,dense-pool-de,2024,grouped5cv-train,mean5,avg,0.1481,0,intfloat/multilingual-e5-small max_len 256; OPTIMISTIC pool 20508-20553 (= fold gold + 20000 random),9034b8bcb1
+C0-task2-all-NEI-floor-de,2026-12-02,14b44f3,C0,task2-all-NEI-floor-de,-,grouped5cv-train,all,e2e_macro_f1,0.1864,0,trivial floor: every retrieved pair labelled NEI; formula UNVERIFIED,9034b8bcb1

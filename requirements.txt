@@ -1,0 +1,7 @@
+pandas
+pyarrow
+numpy
+scipy
+scikit-learn
+sentence-transformers
+huggingface_hub
